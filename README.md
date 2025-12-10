@@ -13,45 +13,45 @@ Goals
 -Preprocess and clean real-world health and economic data
 -Build and evaluate predictive ML models
 -Identify most influential variables for lifespan improvement
--Provide actionable insights for policy makers & researchers
+-Provide actionable insights for policy makers & researchers.
 
 ---
 
 Dataset
 
-Rows: 2,938
-Columns: 22
-Countries: 193
-Years: 2000–2015
+Rows: 2,938,
+Columns: 22,
+Countries: 193,
+Years: 2000–2015,
 
 Key Features:
 
-Life expectancy (target)
-GDP per capita
-Adult & infant mortality
-Schooling (years)
-HIV/AIDS prevalence
-Vaccination coverage
-BMI, Alcohol consumption
-Healthcare expenditure
-Country development status
-Income composition index
+Life expectancy (target),
+GDP per capita,
+Adult & infant mortality,
+Schooling (years),
+HIV/AIDS prevalence,
+Vaccination coverage,
+BMI, Alcohol consumption,
+Healthcare expenditure,
+Country development status,
+Income composition index.
 
 ---
 
 Project Workflow
 
-Load and inspect dataset 
-Handle missing values & outliers 
-Encode categorical features 
-Feature scaling 
-Exploratory Data Analysis (EDA):
-Trend analysis
-Correlation heatmaps
-Relationship visualizations
-Train/test split 
-Model training & evaluation 
-Feature importance ranking 
+-Load and inspect dataset, 
+-Handle missing values & outliers, 
+-Encode categorical features,
+-Feature scaling, 
+-Exploratory Data Analysis (EDA):
+Trend analysis,
+Correlation heatmaps,
+Relationship visualizations,
+-Train/test split, 
+-Model training & evaluation, 
+-Feature importance ranking.
 
 ---
 
